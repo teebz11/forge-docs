@@ -1,0 +1,17 @@
+{
+  "name": "forge-enforcer-notion-setup",
+  "version": "1.0.0",
+  "description": "Comprehensive Notion workspace setup for FORGE ENFORCER documentation",
+  "main": "setup-notion-workspace.js",
+  "scripts": {
+    "setup": "node setup-notion-workspace.js",
+    "test": "node test-notion-connection.js"
+  },
+  "keywords": ["notion", "documentation", "forge-enforcer"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.5"
+  }
+}
